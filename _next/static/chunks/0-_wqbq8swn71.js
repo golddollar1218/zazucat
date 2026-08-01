@@ -263,7 +263,7 @@
                       className: "flex items-center gap-[15px]",
                       children: [
                         (0, t.jsx)("a", {
-                            href:"https://x.com/ZazuTheCatSol",
+                            href:"https://x.com/ZazuTheCatX",
                           className:
                             "text-white hover:text-nf-grey-7 transition-colors",
                           children: (0, t.jsx)(i, { size: 20, strokeWidth: 2 }),

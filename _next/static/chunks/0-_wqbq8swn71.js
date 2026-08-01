@@ -156,11 +156,11 @@
         { label: "HOME", href: "#" },
         {
           label: "PUMP.FUN",
-          href: "https://pump.fun/coin/ComingSoon",
+          href: "https://pump.fun/coin/Bp7ivPMccQTVQp32A4Mn8djJn54QLsgpj5twMSY1pump",
           target: "_blank",
         },
       ],
-      h = "ComingSoon";
+      h = "Bp7ivPMccQTVQp32A4Mn8djJn54QLsgpj5twMSY1pump";
     e.s(
       [
         "default",
@@ -250,7 +250,7 @@
                                     : b
                                       ? h
                                       : m
-                                        ? "ComingSoon"
+                                        ? "Bp7ivPMccQTVQp32A4Mn8djJn54QLsgpj5twMSY1pump"
                                         : "COPY CA",
                                 }),
                               ],
@@ -1066,7 +1066,7 @@
       item: e,
       variant: n = "backdrop",
       rank: a,
-      comingSoon: l,
+      Bp7ivPMccQTVQp32A4Mn8djJn54QLsgpj5twMSY1pump: l,
       onOpenModal: o,
     }) {
       let [c, u] = (0, s.useState)(!1),
@@ -1355,8 +1355,8 @@
       items: r,
       isTopTen: n = !1,
       variant: i = "backdrop",
-      comingSoon: a = !1,
-      comingSoonAfter: l,
+      Bp7ivPMccQTVQp32A4Mn8djJn54QLsgpj5twMSY1pump: a = !1,
+      Bp7ivPMccQTVQp32A4Mn8djJn54QLsgpj5twMSY1pumpAfter: l,
       onOpenModal: o,
     }) {
       let c = (0, s.useRef)(null),
@@ -1433,7 +1433,7 @@
                                 item: e,
                                 variant: i,
                                 rank: void 0,
-                                comingSoon: a || (null != l && s >= l),
+                                Bp7ivPMccQTVQp32A4Mn8djJn54QLsgpj5twMSY1pump: a || (null != l && s >= l),
                                 onOpenModal: o,
                               },
                               e.id,
@@ -1817,7 +1817,7 @@
                     title: "Zazu Originals",
                     variant: "poster",
                     items: h,
-                    comingSoonAfter: r.length,
+                    Bp7ivPMccQTVQp32A4Mn8djJn54QLsgpj5twMSY1pumpAfter: r.length,
                     onOpenModal: (e) => {
                       let t = r.findIndex((t) => t.id === e.id);
                       t >= 0
